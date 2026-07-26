@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-07-26T14:37:08",
+  "description": "## [1.19.1-dev.1](https://gitlab.com/Paresh-Maheshwari/paresh-patches/compare/v1.19.0...v1.19.1-dev.1) (2026-07-26)\n\n\n### Bug Fixes\n\n* update recommended versions for ProtonVPN, Plus Messenger and Telegram ([7123d1c](https://gitlab.com/Paresh-Maheshwari/paresh-patches/commit/7123d1c9c068fdc4d7752f2ff4965029595cacb6))",
+  "download_url": "https://gitlab.com/Paresh-Maheshwari/paresh-patches/-/releases/v1.19.1-dev.1/downloads/patches-1.19.1-dev.1.mpp",
+  "signature_download_url": "",
+  "version": "1.19.1-dev.1"
+}
